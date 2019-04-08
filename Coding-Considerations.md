@@ -5,7 +5,6 @@
 One common way to structure projects is locate CSS, JS, and tests together inside folders grouped by feature or route.
 
 `common/
-
   Avatar.js
   Avatar.css
   APIUtils.js
