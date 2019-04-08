@@ -15,3 +15,11 @@ Using a component centric file structure, each component will have a test file. 
       //Test
      })
     })
+
+
+### Typical Unit Tests
+
+The following is a list of example Unit tests to create:
+* Component render test
+* Test to verify number of components that are rendered
+* Test to confirm all component props can be instantiated (state or function)
