@@ -8,7 +8,7 @@ One common way to structure projects is locate CSS, JS, and tests together insid
 
 `feed/ index.js, Feed.js, Feed.css, FeedStory.js, FeedStory.test.js, FeedAPI.js`
 
-'profile/ index.js, Profile.js, ProfileHeader.js, ProfileHeader.css, ProfileAPI.js`
+`profile/ index.js, Profile.js, ProfileHeader.js, ProfileHeader.css, ProfileAPI.js`
 
 
 # Java
