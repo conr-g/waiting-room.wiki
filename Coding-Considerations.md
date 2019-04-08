@@ -1,6 +1,12 @@
 # Javascript
 
 ## React
+### Naming Conventions
+
+A Component (file)name should always be capitalized - MyComponent.js
+
+Tests should be the component name + test - MyComponent.test.js
+
 ### File Structure
 
 One common way to structure projects is to use a **component-centric** file layout. I.e. locate CSS, JS, and tests together inside folders grouped by feature or route.
