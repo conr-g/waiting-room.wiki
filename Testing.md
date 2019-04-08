@@ -9,6 +9,9 @@ Using a component centric file structure, each component will have a test file. 
 `describe('Component', () => {`
 
   `beforeEach(() => {`
+
   `//Do something`
+
   `})`
+
 `})`
