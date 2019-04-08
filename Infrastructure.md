@@ -9,4 +9,10 @@ Due to the current state of things, developing the API layer is not possible on 
 
 ## Proposed Plan
 
+The proposed plan is to host the API and Database on a server, which the app will connect to. 
+
 ![Architecture](https://i.imgur.com/PACjGRn.png)
+
+## Future Considerations
+
+Assuming all the above works correctly, the plan is to push the API layer to the local development instance
