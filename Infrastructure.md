@@ -9,4 +9,4 @@ Due to the current state of things, developing the API layer is not possible on 
 
 ## Proposed Plan
 
-![Architecture](https://imgur.com/PACjGRn)
+![Architecture](https://i.imgur.com/PACjGRn.png)
