@@ -9,6 +9,7 @@ One common way to structure projects is locate CSS, JS, and tests together insid
   Avatar.css
   APIUtils.js
   APIUtils.test.js
+
 feed/
   index.js
   Feed.js
@@ -16,6 +17,7 @@ feed/
   FeedStory.js
   FeedStory.test.js
   FeedAPI.js
+
 profile/
   index.js
   Profile.js
