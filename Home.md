@@ -1,6 +1,6 @@
 # Waiting Room wiki!
 
-## What is Waiting Room?
+### What is Waiting Room?
 
 The waiting room project is designed to help facilitate employee activities in the waiting room. 
 
