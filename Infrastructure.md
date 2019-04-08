@@ -15,4 +15,4 @@ The proposed plan is to host the API and Database on a server, which the app wil
 
 ## Future Considerations
 
-Assuming all the above works correctly, the plan is to push the API layer to the local development instance
+Assuming all the above works correctly, the plan is to push the API layer to the local development instance. This will allow multiple people to work on the API layer simultaneously.
