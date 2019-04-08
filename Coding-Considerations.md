@@ -4,12 +4,12 @@
 
 One common way to structure projects is to use a **component-centric** file layout. I.e. locate CSS, JS, and tests together inside folders grouped by feature or route.
 
-`components`
-    `└── FilterSlider`
-        `├── __tests__`
-        `│   └── FilterSlider-test.js`
-        `├── FilterSlider.jsx`
-        `└── FilterSlider.scss`
+`components
+    └── FilterSlider
+        ├── __tests__
+        │   └── FilterSlider-test.js
+        ├── FilterSlider.jsx
+        └── FilterSlider.scss`
 
 `common/ Avatar.js, Avatar.css, APIUtils.js, APIUtils.test.js`
 
