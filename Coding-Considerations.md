@@ -5,7 +5,7 @@
 
 A Component (file)name should always be capitalized - MyComponent.js
 
-Tests should be the component name + test - MyComponent.test.js
+Tests should be the componentname.test - MyComponent.test.js
 
 ### File Structure
 
