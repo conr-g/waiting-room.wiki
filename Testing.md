@@ -33,3 +33,7 @@ A typical snapshot test case for a app renders a UI component, takes a snapshot,
 
     () => expect(wrapper).toMatchSnapshot()
 This will output a snapshot file that contains a 'render' of what your Component looks like. This must be correct in order to write tests for your component. 
+
+## Browser Tests
+
+This will be performed using Selenium 
