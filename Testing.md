@@ -4,7 +4,10 @@ The project will use a TDD (Test Driven Development) approach. I.e. a test is fi
 
 ## Unit Tests
 
-Using a component centric file structure, each component will have a test file. The structure of this file will be as follows:
+Unit tests will be written alongside each React component. I.e. MyComponent.js will have a MyComponent.test.js test file.
+These tests will be run through Jest using the specified script command in package.json
+
+Using a component-centric file structure, each component will have a test file. The structure of this file will be as follows:
 
 
     describe('Component', () => {
@@ -36,4 +39,4 @@ This will output a snapshot file that contains a 'render' of what your Component
 
 ## Browser Tests
 
-This will be performed using Selenium 
+This will be performed using Selenium. To keep Browser tests separate from Unit Tests, they will be run using Mocha. Similarly there will be a separate script specified in the package.json
