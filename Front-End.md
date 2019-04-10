@@ -1,5 +1,3 @@
-# Frontend 
-
 The front end for the waiting room app will be built using the following stack:
 
 [React](https://reactjs.org/) - Primary Javascript Framework
