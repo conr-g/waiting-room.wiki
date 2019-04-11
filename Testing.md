@@ -2,6 +2,10 @@
 
 The project will use a TDD (Test Driven Development) approach. I.e. a test is first written. Then code to make the test pass is written.
 
+### Stack
+
+See package.json
+
 ## Unit Tests
 
 Unit tests will be written alongside each React component. I.e. MyComponent.js will have a MyComponent.test.js test file.
