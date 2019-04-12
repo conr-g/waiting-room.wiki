@@ -1,7 +1,5 @@
 # Flow Charts
 
-## Base App
-
 ### Login Process - Template 1
 ![Application Signup](https://i.imgur.com/kf2XEVC.png)
 
