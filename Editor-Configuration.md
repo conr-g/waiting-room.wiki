@@ -19,3 +19,5 @@ Highlight Matching Tag
 Live Server
 
 snapshot-tools
+
+REST Client
