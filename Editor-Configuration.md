@@ -21,3 +21,5 @@ Live Server
 snapshot-tools
 
 REST Client
+
+GitLens - Git supercharged
