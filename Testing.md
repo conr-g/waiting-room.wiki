@@ -45,4 +45,13 @@ This will output a snapshot file that contains a 'render' of what your Component
 
 This will be performed using Selenium. To keep Browser tests separate from Unit Tests, they will be run using Mocha. Similarly there will be a separate script specified in the package.json
 
-The code structure will follow those used in the unit tests. I.e. describe() and it(). However the commands used will be browser instructions.
+The code structure will follow those used in the unit tests. However the commands used will be browser instructions.
+
+    describe('Home page', () => {
+     beforeEach(() => {
+     //Do something
+     })
+     test('Create a new training plan', () => {
+      //Test
+     })
+    })
