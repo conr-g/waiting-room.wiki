@@ -6,5 +6,11 @@
 ### Main Overview Flow - Template 2
 ![Main Overview Flow of all components](https://i.imgur.com/F2dELAZ.png)
 
+### Change Password - Template 3 
+![Change Password](https://i.imgur.com/WbwLtfd.png)
 
+### Input Skills - Template 4
+![Input Skills](https://i.imgur.com/4c1amKc.png)
 
+### Manager - View Skills - Template 6
+![Manager View Skills](https://i.imgur.com/9u3SHo6.png)
