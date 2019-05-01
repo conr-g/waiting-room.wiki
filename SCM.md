@@ -1,6 +1,6 @@
 ## Initial Project setup
 
-Ensure that your VS code editor supports git. 
+Ensure that your VS code editor supports git. (Install git bash for windows)
 
 Create a new folder and open it in VSCode. 
 
