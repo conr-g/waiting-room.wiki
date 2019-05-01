@@ -21,4 +21,10 @@ Navigate to the project:
 
 `cd waiting-room`
 
-## Committing Code 
+## Editing Code 
+
+Prior to making any changes, set up a branch:
+
+`git checkout -b Branch`
+
+This will create a branch and switch to it. Run `git branch` to confirm you are on the newly created one
