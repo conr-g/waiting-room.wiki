@@ -35,3 +35,6 @@ Next commit the changes with `git commit -m "This is my commit message"`
 
 Lastly we can push the code to our remote repository with `git push origin Branch`
 
+## Code Review
+
+Once your code is submitted you will see it on the github repository:
