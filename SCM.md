@@ -2,17 +2,13 @@
 
 Ensure that your VS code editor supports git. 
 
-### Step 1. Initialize repository
-
 Create a new folder and open it in VSCode. 
 
 Open the terminal and run:
 
 `git init`
 
-### Step 2. Clone the remote repository
-
-Paste the following command in the terminal:
+To clone the remote repository, paste the following command in the terminal:
 
 `git clone https://github.com/conr-g/waiting-room.git`
 
@@ -28,3 +24,14 @@ Prior to making any changes, set up a branch:
 `git checkout -b Branch`
 
 This will create a branch and switch to it. Run `git branch` to confirm you are on the newly created one
+
+## Committing Code
+
+Once you have made your changes, run `git status` to confirm which files have been created/modified.
+
+Then run `git add .` to select all files to commit. `git status` to confirm.
+
+Next commit the changes with `git commit -m "This is my commit message"`
+
+Lastly we can push the code to our remote repository with `git push origin Branch`
+
