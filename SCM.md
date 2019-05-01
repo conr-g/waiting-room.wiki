@@ -2,6 +2,12 @@
 
 Ensure that your VS code editor supports git. 
 
-### Step 1. Set repository location
+### Step 1. Create/Set repository location
 
-`git remote add origin ssh://git@github.com/[username]/[repository-name].git`
+Create a new folder and open it in VSCode. 
+
+Open the terminal (ensuring you are in the correct path) and paste the following command:
+
+`git remote add origin ssh://git@github.com/conr-g/waiting-room.git`
+
+### Step 2. 
