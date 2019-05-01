@@ -37,4 +37,10 @@ Lastly we can push the code to our remote repository with `git push origin Branc
 
 ## Code Review
 
-Once your code is submitted you will see it on the github repository:
+Once your code is submitted (on a branch) you will see it on the github repository as a recently pushed branch:
+
+![](https://i.imgur.com/IfEsqiF.png)
+
+To review the code click 'Compare & Pull Request'. Here you can write comments, assign reviewers and view the diffs of the code change. Once you are satisfied with it, you can put it forward for review by clicking 'Create pull request'
+
+Once all parties are happy with the change you can merge this branch into the master project by clicking 'Merge pull request'. 
