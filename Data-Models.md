@@ -1,0 +1,1 @@
+The figure below is some UML based on the discussion we had about the data objects we would need to use. ![UML](https://imgur.com/a/47TPb6L)
