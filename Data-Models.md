@@ -1,1 +1,1 @@
-The figure below is some UML based on the discussion we had about the data objects we would need to use. ![UML](https://imgur.com/a/47TPb6L)
+The figure below is some UML based on the discussion we had about the data objects we would need to use. ![UML](https://i.imgur.com/fUHjttw.png)
