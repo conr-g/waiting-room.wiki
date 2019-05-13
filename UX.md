@@ -3,8 +3,8 @@
 ### Login Process - Template 1
 ![Application Signup](https://i.imgur.com/kf2XEVC.png)
 
-### Main Overview Flow - Template 2
-![Main Overview Flow of all components](https://i.imgur.com/F2dELAZ.png)
+### Main Overview Flow v2 - Template 2
+![Main Overview Flow of all components](https://i.imgur.com/J0ZZRGP.png)
 
 ### Change Password - Template 3 
 ![Change Password](https://i.imgur.com/WbwLtfd.png)
