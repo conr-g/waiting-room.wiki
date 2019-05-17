@@ -4,7 +4,7 @@ You can get a copy from here:
 
 https://code.visualstudio.com/
 
-### Extensions
+### VS Code Extensions
 
 The following Extensions are recommended:
 
@@ -23,3 +23,11 @@ snapshot-tools
 REST Client
 
 GitLens - Git supercharged
+
+### Chrome Extensions
+
+React Developer Tools
+https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi
+
+Redux DevTools
+https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd
