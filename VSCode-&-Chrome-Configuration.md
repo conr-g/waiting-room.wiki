@@ -29,4 +29,5 @@ GitLens - Git supercharged
 [React Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)
 
 [Redux DevTools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd)
+
 [Redux DevTools config](https://github.com/zalmoxisus/redux-devtools-extension#usage)
