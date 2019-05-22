@@ -1,4 +1,4 @@
-# Waiting Room (front-end)
+# waiting-room (front-end)
 
 * Install Node.js
 * In terminal:
@@ -7,7 +7,7 @@
 
 `npm start`
 
-# TWR-UMS (back-end)
+# twr-ums (back-end)
 
 * Install JDK 8+
 * Install MongoDB
