@@ -44,3 +44,10 @@ Once your code is submitted (on a branch) you will see it on the github reposito
 To review the code click 'Compare & Pull Request'. Here you can write comments, assign reviewers and view the diffs of the code change. Once you are satisfied with it, you can put it forward for review by clicking 'Create pull request'
 
 Once all parties are happy with the change you can merge this branch into the master project by clicking 'Merge pull request'. 
+
+## Remove Code
+
+If you want to wipe what you have locally:
+
+`git checkout .`
+`git clean -f`
