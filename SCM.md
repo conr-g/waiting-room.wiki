@@ -50,6 +50,7 @@ Once all parties are happy with the change you can merge this branch into the ma
 If you want to wipe what you have locally:
 
 `git checkout .`
+
 `git clean -f`
 
 ## Extra
