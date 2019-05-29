@@ -14,3 +14,8 @@
 * Underestimated complexity of the 'Reduxify' task. Added a lot of extra work items under it.
 * Daily meeting did not follow a scrum format. 
 * Underestimated connecting the front end to the API
+
+## Solutions
+
+* Split large tasks into smaller work items.
+* Use a scrum format for daily meetings.
