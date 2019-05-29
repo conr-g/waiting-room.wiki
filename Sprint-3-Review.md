@@ -1,15 +1,15 @@
-##Demo
+## Demo
 
 * Demo'd Redux process
 * Demo'd updated Login page
 * Reviewed Java API re-factor
 
-##Completion rate
+## Completion rate
 
 Aimed to complete: 35
 Achieved: 18
 
-##Retrospective
+## Retrospective
 
 * Underestimated complexity of the 'Reduxify' task. Added a lot of extra work items under it.
 * Daily meeting did not follow a scrum format. 
