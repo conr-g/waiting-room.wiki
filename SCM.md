@@ -51,3 +51,8 @@ If you want to wipe what you have locally:
 
 `git checkout .`
 `git clean -f`
+
+## Extra
+Change origin URL
+`git remote set-url origin https://github.com/xyz/myproj.git`
+`git push -u origin master`
