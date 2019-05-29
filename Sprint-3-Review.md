@@ -6,8 +6,8 @@
 
 ## Completion rate
 
-Aimed to complete: 35
-Achieved: 18
+* Aimed to complete: 35
+* Achieved: 18
 
 ## Retrospective
 
