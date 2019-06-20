@@ -58,3 +58,9 @@ Change origin URL
 `git remote set-url origin https://github.com/xyz/myproj.git`
 
 `git push -u origin master`
+
+## Working with Branching
+
+Submit your branch change. For someone else to pull it down:
+
+`git checkout remotes/origin/branchname`
