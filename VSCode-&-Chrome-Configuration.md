@@ -18,7 +18,7 @@ Highlight Matching Tag
 
 Live Server
 
-snapshot-tools
+JESST
 
 REST Client
 
