@@ -9,7 +9,7 @@
 
 ## Retrospective
 
-* We will be able to have consistent selenium test coverage moving forward (now that the infrastructure for it has been established)
+* We are now able to have consistent selenium test coverage moving forward (now that the infrastructure for it has been established)
 * Project velocity is hamstrung by spending excessive time trying to make the UI match the mocks. Objective of the project is develop the application rather than focus on building a distinct visual style. 
 * Generic UI mocks leave design open to 'artistic interpretation'.
 * 'Stretch Goal' column has been mostly useless. Also removing Project S T I from Kanban as it served no purpose.
