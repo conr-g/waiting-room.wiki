@@ -15,5 +15,5 @@
 
 ## Solutions
 
-* After this sprint we will use existing mocks more as a guide, rather than absolute truth.
-*
+* After this sprint we will use existing mocks more as a guide, rather than absolute truth. We will not split page items into multiple paper objects! 
+* As a style guide for designing components please use: https://github.com/alexanmtz/material-sense 
