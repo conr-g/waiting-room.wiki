@@ -4,13 +4,13 @@ Wireframe
 ![](https://i.imgur.com/SpmraY6.jpg)
 
 Material UI component layout
-JSX:
-`      <div>
-        <CssBaseline />
-        <TopNav currentPath={currentPath} />
-        My Details
-      </div>
-`
+
+The My Details heading will be a `<Typography variant="h1">`.
+The page will be contained in a `<Paper>` object.
+For section heading (Personal, Account) `<Typography variant="h6"> `
+For data items (Name, phone, etc) use  `<Typography variant="subtitle1"> `
+For the edit button, use an edit icon. `import Icon from "@material-ui/icons/Edit";`
+
 
 
 ## My Skills
