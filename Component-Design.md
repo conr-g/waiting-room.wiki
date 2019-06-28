@@ -36,7 +36,7 @@ Github Page:
 
 
 The table column headings will be: 
-Actions, Course Name, Course Details, Completion Date, Course Review
+Actions, Course Name, Technology, Link, Completion Date, Course Review
 
 ## View Skills
 
