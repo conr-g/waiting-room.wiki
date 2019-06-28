@@ -4,6 +4,14 @@ Wireframe
 ![](https://i.imgur.com/SpmraY6.jpg)
 
 Material UI component layout
+JSX:
+`      <div>
+        <CssBaseline />
+        <TopNav currentPath={currentPath} />
+        My Details
+      </div>
+`
+
 
 ## My Skills
 
