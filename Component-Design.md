@@ -19,9 +19,10 @@ For the divider between Person and Account section use `<Divider variant="middle
 
 ## My Skills
 
-Wireframe 
+**Wireframe **
+![](https://i.imgur.com/POlK7H7.jpg)
 
-Material UI component layout
+**Material UI component layout**
 
 ## View Skills
 
