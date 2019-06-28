@@ -1,9 +1,9 @@
 ## My Details
 
-Wireframe 
+**Wireframe **
 ![](https://i.imgur.com/SpmraY6.jpg)
 
-Material UI component layout
+**Material UI component layout**
 
 The My Details heading will be a `<Typography variant="h1">`.
 
@@ -15,6 +15,7 @@ For data items (Name, phone, etc) use  `<Typography variant="subtitle1"> `
 
 For the edit button, use an edit icon. `import Icon from "@material-ui/icons/Edit";`
 
+For the divider between Person and Account section use `<Divider variant="middle" />`
 
 ## My Skills
 
