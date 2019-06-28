@@ -25,9 +25,13 @@ For the divider between Person and Account section use `<Divider variant="middle
 **Material UI component layout**
 
 This table will use material-table. Will need to import this into the project via npm.
+
 Table Demo:
+
 `https://material-ui.com/components/tables/`
+
 Github Page: 
+
 `https://github.com/mbrn/material-table`
 
 
