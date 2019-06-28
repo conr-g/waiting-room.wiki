@@ -1,4 +1,4 @@
-## My Details
+## My Area > My Details
 
 **Wireframe **
 ![](https://i.imgur.com/SpmraY6.jpg)
@@ -17,7 +17,7 @@ For the edit button, use an edit icon. `import Icon from "@material-ui/icons/Edi
 
 For the divider between Person and Account section use `<Divider variant="middle" />`
 
-## My Skills
+## My Area > My Skills
 
 **Wireframe **
 ![](https://i.imgur.com/gTBNJJY.jpg)
@@ -38,8 +38,14 @@ Github Page:
 The table column headings will be: 
 Actions, Course Name, Technology, Link, Completion Date, Course Review
 
-## View Skills
+## Customer Technologies
 
-Wireframe 
+**Wireframe**
 
-Material UI component layout
+**Material UI component layout**
+
+## Quiz
+
+**Wireframe**
+
+**Material UI component layout**
