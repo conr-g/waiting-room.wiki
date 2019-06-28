@@ -24,6 +24,8 @@ For the divider between Person and Account section use `<Divider variant="middle
 
 **Material UI component layout**
 
+The table column headings will be: Actions, Course Name, Course Details, Completion Date, Course Review
+
 ## View Skills
 
 Wireframe 
