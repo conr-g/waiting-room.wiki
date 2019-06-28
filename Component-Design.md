@@ -20,7 +20,7 @@ For the divider between Person and Account section use `<Divider variant="middle
 ## My Skills
 
 **Wireframe **
-![](https://i.imgur.com/POlK7H7.jpg)
+![](https://i.imgur.com/gTBNJJY.jpg)
 
 **Material UI component layout**
 
